@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro Web</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+ <header>
+    <h1>La Buena Suerte</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="capitulos.html">Capítulos</a></li>
+            <li><a href="reglas.html">Reglas</a></li>
+            <li><a href="autores.html">Autores</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="portada">
+    <h2>Una fábula sobre crear tu propia Buena Suerte</h2>
+    <p>
+        Este libro cuenta la historia de Sid y Nott, dos caballeros que reciben un reto:
+        encontrar el Trébol Mágico en el Bosque Encantado. A través de esta búsqueda,
+        aprenderán la diferencia entre la suerte y la Buena Suerte: aquella que se crea
+        trabajando, preparando las circunstancias y confiando.
+    </p>
+</section>
+
+
+<section class="contenido">
+
+    <h2>Segunda Parte: La Leyenda del Trébol Mágico</h2>
+    <p>Merlín anuncia el nacimiento del Trébol Mágico. Sid y Nott aceptan el reto, pero actúan de forma muy distinta.</p>
+
+    <h2>• El Gnomo de la Tierra</h2>
+    <p>Sid descubre que en el bosque nunca nacen tréboles porque la tierra es vieja y dura. Decide renovarla.</p>
+
+    <h2>• La Dama del Lago</h2>
+    <p>Sid comparte el agua con la Dama del Lago y entiende la importancia de crear suerte también para otros.</p>
+
+    <h2>• Morgana y el Búho</h2>
+    <p>La bruja intenta engañar a Sid y a Nott. Sid mantiene la fe, Nott abandona.</p>
+
+    <h2>• La Lluvia de Semillas</h2>
+    <p>Caen miles de semillas de trébol por todo el bosque, pero solo germinan donde Sid creó las condiciones.</p>
+
+</section>
+
+</body>
+</html>
